@@ -1,6 +1,7 @@
-## Create Your Own React 19 Project with Vite and TailwindCSS
-This repository can be used in multiple ways to set up your own project. The most straightforward approach is to execute the following command in the terminal:
+## Create Your Own React Project with Vite, Redux Toolkit, and TailwindCSS
+
+This repository can be used in multiple ways to set up your own project. The simplest way is to run the following command in your terminal:
 
 ```bash
-npx degit StayTunedWithSuez/vite-react-tailwind#main <YOUR_PROJECT_NAME>
+npx degit StayTunedWithSuez/vite-react-redux-tailwind#main <YOUR_PROJECT_NAME>
 ```
